@@ -1,6 +1,6 @@
-package com.pizzalicious;
+package com.pluralsight;
 
-import com.pizzalicious.ui.UserInterface;
+import com.pluralsight.ui.UserInterface;
 
 public class Program {
     public static void main(String[] args) {

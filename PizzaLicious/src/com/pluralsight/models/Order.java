@@ -1,4 +1,4 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
 import java.util.ArrayList;
 import java.util.Collections;

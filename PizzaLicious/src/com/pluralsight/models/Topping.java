@@ -1,7 +1,7 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
-import com.pizzalicious.enums.PizzaSize;
-import com.pizzalicious.enums.ToppingCategory;
+import com.pluralsight.enums.PizzaSize;
+import com.pluralsight.enums.ToppingCategory;
 
 public class Topping {
     private final String name;

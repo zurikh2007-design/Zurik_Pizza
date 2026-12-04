@@ -1,4 +1,4 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
 public class OrderItem {
     private final Product product;

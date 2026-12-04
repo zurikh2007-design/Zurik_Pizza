@@ -1,4 +1,4 @@
-package com.pizzalicious.enums;
+package com.pluralsight.enums;
 
 public enum PizzaSize {
     PERSONAL(8, 8.50, 1.00, 0.50, 0.75, 0.30),

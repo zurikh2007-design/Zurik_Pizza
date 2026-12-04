@@ -1,6 +1,6 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
-import com.pizzalicious.enums.DrinkSize;
+import com.pluralsight.enums.DrinkSize;
 
 public class Drink extends Product {
     private final DrinkSize size;

@@ -1,4 +1,4 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
 public abstract class Product {
     private final String name;

@@ -1,4 +1,4 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
 public class GarlicKnots extends Product {
     private static final double PRICE = 1.50;

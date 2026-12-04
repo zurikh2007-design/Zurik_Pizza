@@ -1,8 +1,8 @@
-package com.pizzalicious.ui;
+package com.pluralsight.ui;
 
-import com.pizzalicious.data.ReceiptManager;
-import com.pizzalicious.enums.*;
-import com.pizzalicious.models.*;
+import com.pluralsight.data.ReceiptManager;
+import com.pluralsight.enums.*;
+import com.pluralsight.models.*;
 
 import java.io.IOException;
 import java.nio.file.Path;

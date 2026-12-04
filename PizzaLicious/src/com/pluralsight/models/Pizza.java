@@ -1,7 +1,7 @@
-package com.pizzalicious.models;
+package com.pluralsight.models;
 
-import com.pizzalicious.enums.CrustType;
-import com.pizzalicious.enums.PizzaSize;
+import com.pluralsight.enums.CrustType;
+import com.pluralsight.enums.PizzaSize;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
