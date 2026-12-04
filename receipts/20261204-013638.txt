@@ -1,0 +1,1 @@
+PIZZA-LICIOUS RECEIPT\nDate: 2026-12-04 01:36:38\n--------------------------------\nGarlic Knots\nQuantity: 10 | Each: $1.50 | Subtotal: $15.00\n\n--------------------------------\nTOTAL: $15.00
